@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+pip-wheel-metadata/
+.uv/
+
+# Build / Distribution
+build/
+dist/
+*.egg-info/
+*.spec
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Game specific
+*.db
+*.log
+saves/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# PyInstaller
+*.exe
+*.app
+*.dmg
+*.AppImage
+*.zip
+
+# dead root stub
+
+# dead root stub
+/main.py
